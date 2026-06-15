@@ -153,6 +153,14 @@ namespace Zipper_Man
 
         private void TopMostButton_Click(object sender, EventArgs e)
         {
+            if(TopMostButton.Checked)
+            {
+                this.TopMost = true;
+            }
+            else
+            {
+                this.TopMost = false;
+            }
         }
     }
 }
