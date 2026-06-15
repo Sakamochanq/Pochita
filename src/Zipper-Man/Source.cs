@@ -3,6 +3,7 @@ using Zipper_Man.utils;
 using System;
 using System.IO;
 using System.Reflection;
+using System.Drawing;
 
 namespace Zipper_Man
 {
@@ -160,6 +161,57 @@ namespace Zipper_Man
             else
             {
                 this.TopMost = false;
+            }
+        }
+
+        private void ThemeLightButton_Click(object sender, EventArgs e)
+        {
+            if(ThemeLightButton.Checked)
+            {
+                this.BackColor = Color.White;
+                this.ForeColor = Color.Black;
+
+                ThemeDarkButton.Checked = false;
+                ThemeSystemButton.Checked = false;
+            }
+            else
+            {
+                this.BackColor = SystemColors.Control;
+                this.ForeColor = SystemColors.ControlText;
+            }
+        }
+
+        private void ThemeDarkButton_Click(object sender, EventArgs e)
+        {
+            if (ThemeDarkButton.Checked)
+            {
+                this.BackColor = Color.FromArgb(45, 45, 48);
+                this.ForeColor = Color.White;
+
+                ThemeLightButton.Checked = false;
+                ThemeSystemButton.Checked = false;
+            }
+            else
+            {
+                this.BackColor = SystemColors.Control;
+                this.ForeColor = SystemColors.ControlText;
+            }
+        }
+
+        private void ThemeSystemButton_Click(object sender, EventArgs e)
+        {
+            if (ThemeSystemButton.Checked)
+            {
+                this.BackColor = SystemColors.Control;
+                this.ForeColor = SystemColors.ControlText;
+
+                ThemeLightButton.Checked = false;
+                ThemeDarkButton.Checked = false;
+            }
+            else
+            {
+                this.BackColor = SystemColors.Control;
+                this.ForeColor = SystemColors.ControlText;
             }
         }
     }

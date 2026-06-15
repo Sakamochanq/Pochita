@@ -36,6 +36,13 @@
             this.SelectFolderButton = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripMenuItem2 = new System.Windows.Forms.ToolStripSeparator();
             this.ExitButton = new System.Windows.Forms.ToolStripMenuItem();
+            this.表示VToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.TopMostButton = new System.Windows.Forms.ToolStripMenuItem();
+            this.テーマToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.ThemeLightButton = new System.Windows.Forms.ToolStripMenuItem();
+            this.ThemeDarkButton = new System.Windows.Forms.ToolStripMenuItem();
+            this.toolStripMenuItem3 = new System.Windows.Forms.ToolStripSeparator();
+            this.ThemeSystemButton = new System.Windows.Forms.ToolStripMenuItem();
             this.tabControl1 = new System.Windows.Forms.TabControl();
             this.tabPage1 = new System.Windows.Forms.TabPage();
             this.label4 = new System.Windows.Forms.Label();
@@ -51,13 +58,6 @@
             this.tabPage2 = new System.Windows.Forms.TabPage();
             this.label5 = new System.Windows.Forms.Label();
             this.progressBar1 = new System.Windows.Forms.ProgressBar();
-            this.表示VToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.TopMostButton = new System.Windows.Forms.ToolStripMenuItem();
-            this.テーマToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.ThemeLightButton = new System.Windows.Forms.ToolStripMenuItem();
-            this.ThemeDarkButton = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripMenuItem3 = new System.Windows.Forms.ToolStripSeparator();
-            this.ThemeSystemButton = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip1.SuspendLayout();
             this.tabControl1.SuspendLayout();
             this.tabPage1.SuspendLayout();
@@ -132,6 +132,65 @@
             this.ExitButton.Size = new System.Drawing.Size(240, 22);
             this.ExitButton.Text = "終了";
             this.ExitButton.Click += new System.EventHandler(this.ExitButton_Click);
+            // 
+            // 表示VToolStripMenuItem
+            // 
+            this.表示VToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.TopMostButton,
+            this.テーマToolStripMenuItem});
+            this.表示VToolStripMenuItem.Name = "表示VToolStripMenuItem";
+            this.表示VToolStripMenuItem.Size = new System.Drawing.Size(74, 20);
+            this.表示VToolStripMenuItem.Text = "表示（&V）";
+            // 
+            // TopMostButton
+            // 
+            this.TopMostButton.CheckOnClick = true;
+            this.TopMostButton.Name = "TopMostButton";
+            this.TopMostButton.ShortcutKeys = ((System.Windows.Forms.Keys)(((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.Alt) 
+            | System.Windows.Forms.Keys.V)));
+            this.TopMostButton.Size = new System.Drawing.Size(197, 22);
+            this.TopMostButton.Text = "最前面表示";
+            this.TopMostButton.Click += new System.EventHandler(this.TopMostButton_Click);
+            // 
+            // テーマToolStripMenuItem
+            // 
+            this.テーマToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.ThemeLightButton,
+            this.ThemeDarkButton,
+            this.toolStripMenuItem3,
+            this.ThemeSystemButton});
+            this.テーマToolStripMenuItem.Name = "テーマToolStripMenuItem";
+            this.テーマToolStripMenuItem.Size = new System.Drawing.Size(197, 22);
+            this.テーマToolStripMenuItem.Text = "テーマ";
+            // 
+            // ThemeLightButton
+            // 
+            this.ThemeLightButton.CheckOnClick = true;
+            this.ThemeLightButton.Name = "ThemeLightButton";
+            this.ThemeLightButton.Size = new System.Drawing.Size(180, 22);
+            this.ThemeLightButton.Text = "ライト（&L）";
+            this.ThemeLightButton.Click += new System.EventHandler(this.ThemeLightButton_Click);
+            // 
+            // ThemeDarkButton
+            // 
+            this.ThemeDarkButton.CheckOnClick = true;
+            this.ThemeDarkButton.Name = "ThemeDarkButton";
+            this.ThemeDarkButton.Size = new System.Drawing.Size(180, 22);
+            this.ThemeDarkButton.Text = "ダーク（&D）";
+            this.ThemeDarkButton.Click += new System.EventHandler(this.ThemeDarkButton_Click);
+            // 
+            // toolStripMenuItem3
+            // 
+            this.toolStripMenuItem3.Name = "toolStripMenuItem3";
+            this.toolStripMenuItem3.Size = new System.Drawing.Size(177, 6);
+            // 
+            // ThemeSystemButton
+            // 
+            this.ThemeSystemButton.CheckOnClick = true;
+            this.ThemeSystemButton.Name = "ThemeSystemButton";
+            this.ThemeSystemButton.Size = new System.Drawing.Size(180, 22);
+            this.ThemeSystemButton.Text = "システム（&S）";
+            this.ThemeSystemButton.Click += new System.EventHandler(this.ThemeSystemButton_Click);
             // 
             // tabControl1
             // 
@@ -303,62 +362,6 @@
             this.progressBar1.Name = "progressBar1";
             this.progressBar1.Size = new System.Drawing.Size(539, 10);
             this.progressBar1.TabIndex = 6;
-            // 
-            // 表示VToolStripMenuItem
-            // 
-            this.表示VToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.TopMostButton,
-            this.テーマToolStripMenuItem});
-            this.表示VToolStripMenuItem.Name = "表示VToolStripMenuItem";
-            this.表示VToolStripMenuItem.Size = new System.Drawing.Size(74, 20);
-            this.表示VToolStripMenuItem.Text = "表示（&V）";
-            // 
-            // TopMostButton
-            // 
-            this.TopMostButton.CheckOnClick = true;
-            this.TopMostButton.Name = "TopMostButton";
-            this.TopMostButton.ShortcutKeys = ((System.Windows.Forms.Keys)(((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.Alt) 
-            | System.Windows.Forms.Keys.V)));
-            this.TopMostButton.Size = new System.Drawing.Size(197, 22);
-            this.TopMostButton.Text = "最前面表示";
-            this.TopMostButton.Click += new System.EventHandler(this.TopMostButton_Click);
-            // 
-            // テーマToolStripMenuItem
-            // 
-            this.テーマToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.ThemeLightButton,
-            this.ThemeDarkButton,
-            this.toolStripMenuItem3,
-            this.ThemeSystemButton});
-            this.テーマToolStripMenuItem.Name = "テーマToolStripMenuItem";
-            this.テーマToolStripMenuItem.Size = new System.Drawing.Size(197, 22);
-            this.テーマToolStripMenuItem.Text = "テーマ";
-            // 
-            // ThemeLightButton
-            // 
-            this.ThemeLightButton.CheckOnClick = true;
-            this.ThemeLightButton.Name = "ThemeLightButton";
-            this.ThemeLightButton.Size = new System.Drawing.Size(180, 22);
-            this.ThemeLightButton.Text = "ライト（&L）";
-            // 
-            // ThemeDarkButton
-            // 
-            this.ThemeDarkButton.CheckOnClick = true;
-            this.ThemeDarkButton.Name = "ThemeDarkButton";
-            this.ThemeDarkButton.Size = new System.Drawing.Size(180, 22);
-            this.ThemeDarkButton.Text = "ダーク（&D）";
-            // 
-            // toolStripMenuItem3
-            // 
-            this.toolStripMenuItem3.Name = "toolStripMenuItem3";
-            this.toolStripMenuItem3.Size = new System.Drawing.Size(177, 6);
-            // 
-            // ThemeSystemButton
-            // 
-            this.ThemeSystemButton.CheckOnClick = true;
-            this.ThemeSystemButton.Name = "ThemeSystemButton";
-            this.ThemeSystemButton.Size = new System.Drawing.Size(180, 22);
-            this.ThemeSystemButton.Text = "システム（&S）";
             // 
             // Source
             // 
