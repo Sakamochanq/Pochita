@@ -4,6 +4,7 @@ using System;
 using System.IO;
 using System.Reflection;
 using System.Drawing;
+using System.Diagnostics;
 
 namespace Zipper_Man
 {
@@ -225,7 +226,14 @@ namespace Zipper_Man
 
         private void OpenExtractFolderButton_Click(object sender, EventArgs e)
         {
-
+            if (!String.IsNullOrEmpty(SelectExFolderBox.Text))
+            {
+                Process.Start("explorer.exe", SelectExFolderBox.Text);
+            }
+            else
+            {
+                MessageBox.Show("展開先のフォルダをセットして下さい。", title, MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
         }
     }
 }
