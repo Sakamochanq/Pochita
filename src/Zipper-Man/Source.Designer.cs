@@ -58,6 +58,10 @@
             this.tabPage2 = new System.Windows.Forms.TabPage();
             this.label5 = new System.Windows.Forms.Label();
             this.progressBar1 = new System.Windows.Forms.ProgressBar();
+            this.フォルダFToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.SetDesktopPathButton = new System.Windows.Forms.ToolStripMenuItem();
+            this.toolStripMenuItem4 = new System.Windows.Forms.ToolStripSeparator();
+            this.OpenExtractFolderButton = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip1.SuspendLayout();
             this.tabControl1.SuspendLayout();
             this.tabPage1.SuspendLayout();
@@ -69,7 +73,8 @@
             this.menuStrip1.BackColor = System.Drawing.SystemColors.ControlLight;
             this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.ファイルFToolStripMenuItem,
-            this.表示VToolStripMenuItem});
+            this.表示VToolStripMenuItem,
+            this.フォルダFToolStripMenuItem});
             this.menuStrip1.Location = new System.Drawing.Point(0, 0);
             this.menuStrip1.Name = "menuStrip1";
             this.menuStrip1.Size = new System.Drawing.Size(539, 24);
@@ -167,7 +172,7 @@
             // 
             this.ThemeLightButton.CheckOnClick = true;
             this.ThemeLightButton.Name = "ThemeLightButton";
-            this.ThemeLightButton.Size = new System.Drawing.Size(180, 22);
+            this.ThemeLightButton.Size = new System.Drawing.Size(141, 22);
             this.ThemeLightButton.Text = "ライト（&L）";
             this.ThemeLightButton.Click += new System.EventHandler(this.ThemeLightButton_Click);
             // 
@@ -175,20 +180,20 @@
             // 
             this.ThemeDarkButton.CheckOnClick = true;
             this.ThemeDarkButton.Name = "ThemeDarkButton";
-            this.ThemeDarkButton.Size = new System.Drawing.Size(180, 22);
+            this.ThemeDarkButton.Size = new System.Drawing.Size(141, 22);
             this.ThemeDarkButton.Text = "ダーク（&D）";
             this.ThemeDarkButton.Click += new System.EventHandler(this.ThemeDarkButton_Click);
             // 
             // toolStripMenuItem3
             // 
             this.toolStripMenuItem3.Name = "toolStripMenuItem3";
-            this.toolStripMenuItem3.Size = new System.Drawing.Size(177, 6);
+            this.toolStripMenuItem3.Size = new System.Drawing.Size(138, 6);
             // 
             // ThemeSystemButton
             // 
             this.ThemeSystemButton.CheckOnClick = true;
             this.ThemeSystemButton.Name = "ThemeSystemButton";
-            this.ThemeSystemButton.Size = new System.Drawing.Size(180, 22);
+            this.ThemeSystemButton.Size = new System.Drawing.Size(141, 22);
             this.ThemeSystemButton.Text = "システム（&S）";
             this.ThemeSystemButton.Click += new System.EventHandler(this.ThemeSystemButton_Click);
             // 
@@ -363,6 +368,39 @@
             this.progressBar1.Size = new System.Drawing.Size(539, 10);
             this.progressBar1.TabIndex = 6;
             // 
+            // フォルダFToolStripMenuItem
+            // 
+            this.フォルダFToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.SetDesktopPathButton,
+            this.toolStripMenuItem4,
+            this.OpenExtractFolderButton});
+            this.フォルダFToolStripMenuItem.Name = "フォルダFToolStripMenuItem";
+            this.フォルダFToolStripMenuItem.Size = new System.Drawing.Size(84, 20);
+            this.フォルダFToolStripMenuItem.Text = "フォルダ（&F）";
+            // 
+            // SetDesktopPathButton
+            // 
+            this.SetDesktopPathButton.Name = "SetDesktopPathButton";
+            this.SetDesktopPathButton.ShortcutKeys = ((System.Windows.Forms.Keys)(((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.Shift) 
+            | System.Windows.Forms.Keys.D)));
+            this.SetDesktopPathButton.Size = new System.Drawing.Size(277, 22);
+            this.SetDesktopPathButton.Text = "展開先をデスクトップに設定";
+            this.SetDesktopPathButton.Click += new System.EventHandler(this.SetDesktopPathButton_Click);
+            // 
+            // toolStripMenuItem4
+            // 
+            this.toolStripMenuItem4.Name = "toolStripMenuItem4";
+            this.toolStripMenuItem4.Size = new System.Drawing.Size(251, 6);
+            // 
+            // OpenExtractFolderButton
+            // 
+            this.OpenExtractFolderButton.Name = "OpenExtractFolderButton";
+            this.OpenExtractFolderButton.ShortcutKeys = ((System.Windows.Forms.Keys)(((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.Shift) 
+            | System.Windows.Forms.Keys.F)));
+            this.OpenExtractFolderButton.Size = new System.Drawing.Size(254, 22);
+            this.OpenExtractFolderButton.Text = "展開先のフォルダを開く";
+            this.OpenExtractFolderButton.Click += new System.EventHandler(this.OpenExtractFolderButton_Click);
+            // 
             // Source
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 12F);
@@ -421,6 +459,10 @@
         private System.Windows.Forms.ToolStripMenuItem ThemeDarkButton;
         private System.Windows.Forms.ToolStripSeparator toolStripMenuItem3;
         private System.Windows.Forms.ToolStripMenuItem ThemeSystemButton;
+        private System.Windows.Forms.ToolStripMenuItem フォルダFToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem SetDesktopPathButton;
+        private System.Windows.Forms.ToolStripSeparator toolStripMenuItem4;
+        private System.Windows.Forms.ToolStripMenuItem OpenExtractFolderButton;
     }
 }
 

@@ -214,5 +214,18 @@ namespace Zipper_Man
                 this.ForeColor = SystemColors.ControlText;
             }
         }
+
+        private void SetDesktopPathButton_Click(object sender, EventArgs e)
+        {
+            // 任意の環境のデスクトップパスを取得
+            string desktopPath = Environment.GetFolderPath(Environment.SpecialFolder.Desktop);
+
+            this.SelectExFolderBox.Text = desktopPath;
+        }
+
+        private void OpenExtractFolderButton_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
