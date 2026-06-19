@@ -4,6 +4,7 @@ using System;
 using System.IO;
 using System.Reflection;
 using System.Drawing;
+using System.Diagnostics;
 
 namespace Zipper_Man
 {
@@ -212,6 +213,26 @@ namespace Zipper_Man
             {
                 this.BackColor = SystemColors.Control;
                 this.ForeColor = SystemColors.ControlText;
+            }
+        }
+
+        private void SetDesktopPathButton_Click(object sender, EventArgs e)
+        {
+            // 任意の環境のデスクトップパスを取得
+            string desktopPath = Environment.GetFolderPath(Environment.SpecialFolder.Desktop);
+
+            this.SelectExFolderBox.Text = desktopPath;
+        }
+
+        private void OpenExtractFolderButton_Click(object sender, EventArgs e)
+        {
+            if (!String.IsNullOrEmpty(SelectExFolderBox.Text))
+            {
+                Process.Start("explorer.exe", SelectExFolderBox.Text);
+            }
+            else
+            {
+                MessageBox.Show("展開先のフォルダをセットして下さい。", title, MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
     }
