@@ -165,57 +165,6 @@ namespace Zipper_Man
             }
         }
 
-        private void ThemeLightButton_Click(object sender, EventArgs e)
-        {
-            if(ThemeLightButton.Checked)
-            {
-                this.BackColor = Color.White;
-                this.ForeColor = Color.Black;
-
-                ThemeDarkButton.Checked = false;
-                ThemeSystemButton.Checked = false;
-            }
-            else
-            {
-                this.BackColor = SystemColors.Control;
-                this.ForeColor = SystemColors.ControlText;
-            }
-        }
-
-        private void ThemeDarkButton_Click(object sender, EventArgs e)
-        {
-            if (ThemeDarkButton.Checked)
-            {
-                this.BackColor = Color.FromArgb(45, 45, 48);
-                this.ForeColor = Color.White;
-
-                ThemeLightButton.Checked = false;
-                ThemeSystemButton.Checked = false;
-            }
-            else
-            {
-                this.BackColor = SystemColors.Control;
-                this.ForeColor = SystemColors.ControlText;
-            }
-        }
-
-        private void ThemeSystemButton_Click(object sender, EventArgs e)
-        {
-            if (ThemeSystemButton.Checked)
-            {
-                this.BackColor = SystemColors.Control;
-                this.ForeColor = SystemColors.ControlText;
-
-                ThemeLightButton.Checked = false;
-                ThemeDarkButton.Checked = false;
-            }
-            else
-            {
-                this.BackColor = SystemColors.Control;
-                this.ForeColor = SystemColors.ControlText;
-            }
-        }
-
         private void SetDesktopPathButton_Click(object sender, EventArgs e)
         {
             // 任意の環境のデスクトップパスを取得
