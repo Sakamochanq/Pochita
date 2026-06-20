@@ -3,6 +3,8 @@ using Zipper_Man.utils;
 using System;
 using System.IO;
 using System.Reflection;
+using System.Drawing;
+using System.Diagnostics;
 
 namespace Zipper_Man
 {
@@ -148,6 +150,38 @@ namespace Zipper_Man
             catch (Exception ex)
             {
                 MessageBox.Show( ex.Message, title, MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
+        }
+
+        private void TopMostButton_Click(object sender, EventArgs e)
+        {
+            if(TopMostButton.Checked)
+            {
+                this.TopMost = true;
+            }
+            else
+            {
+                this.TopMost = false;
+            }
+        }
+
+        private void SetDesktopPathButton_Click(object sender, EventArgs e)
+        {
+            // 任意の環境のデスクトップパスを取得
+            string desktopPath = Environment.GetFolderPath(Environment.SpecialFolder.Desktop);
+
+            this.SelectExFolderBox.Text = desktopPath;
+        }
+
+        private void OpenExtractFolderButton_Click(object sender, EventArgs e)
+        {
+            if (!String.IsNullOrEmpty(SelectExFolderBox.Text))
+            {
+                Process.Start("explorer.exe", SelectExFolderBox.Text);
+            }
+            else
+            {
+                MessageBox.Show("展開先のフォルダをセットして下さい。", title, MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
     }

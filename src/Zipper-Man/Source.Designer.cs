@@ -36,6 +36,12 @@
             this.SelectFolderButton = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripMenuItem2 = new System.Windows.Forms.ToolStripSeparator();
             this.ExitButton = new System.Windows.Forms.ToolStripMenuItem();
+            this.表示VToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.TopMostButton = new System.Windows.Forms.ToolStripMenuItem();
+            this.フォルダFToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.SetDesktopPathButton = new System.Windows.Forms.ToolStripMenuItem();
+            this.toolStripMenuItem4 = new System.Windows.Forms.ToolStripSeparator();
+            this.OpenExtractFolderButton = new System.Windows.Forms.ToolStripMenuItem();
             this.tabControl1 = new System.Windows.Forms.TabControl();
             this.tabPage1 = new System.Windows.Forms.TabPage();
             this.label4 = new System.Windows.Forms.Label();
@@ -61,7 +67,9 @@
             // 
             this.menuStrip1.BackColor = System.Drawing.SystemColors.ControlLight;
             this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.ファイルFToolStripMenuItem});
+            this.ファイルFToolStripMenuItem,
+            this.表示VToolStripMenuItem,
+            this.フォルダFToolStripMenuItem});
             this.menuStrip1.Location = new System.Drawing.Point(0, 0);
             this.menuStrip1.Name = "menuStrip1";
             this.menuStrip1.Size = new System.Drawing.Size(539, 24);
@@ -124,6 +132,57 @@
             this.ExitButton.Size = new System.Drawing.Size(240, 22);
             this.ExitButton.Text = "終了";
             this.ExitButton.Click += new System.EventHandler(this.ExitButton_Click);
+            // 
+            // 表示VToolStripMenuItem
+            // 
+            this.表示VToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.TopMostButton});
+            this.表示VToolStripMenuItem.Name = "表示VToolStripMenuItem";
+            this.表示VToolStripMenuItem.Size = new System.Drawing.Size(74, 20);
+            this.表示VToolStripMenuItem.Text = "表示（&V）";
+            // 
+            // TopMostButton
+            // 
+            this.TopMostButton.CheckOnClick = true;
+            this.TopMostButton.Name = "TopMostButton";
+            this.TopMostButton.ShortcutKeys = ((System.Windows.Forms.Keys)(((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.Alt) 
+            | System.Windows.Forms.Keys.V)));
+            this.TopMostButton.Size = new System.Drawing.Size(197, 22);
+            this.TopMostButton.Text = "最前面表示";
+            this.TopMostButton.Click += new System.EventHandler(this.TopMostButton_Click);
+            // 
+            // フォルダFToolStripMenuItem
+            // 
+            this.フォルダFToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.SetDesktopPathButton,
+            this.toolStripMenuItem4,
+            this.OpenExtractFolderButton});
+            this.フォルダFToolStripMenuItem.Name = "フォルダFToolStripMenuItem";
+            this.フォルダFToolStripMenuItem.Size = new System.Drawing.Size(84, 20);
+            this.フォルダFToolStripMenuItem.Text = "フォルダ（&F）";
+            // 
+            // SetDesktopPathButton
+            // 
+            this.SetDesktopPathButton.Name = "SetDesktopPathButton";
+            this.SetDesktopPathButton.ShortcutKeys = ((System.Windows.Forms.Keys)(((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.Shift) 
+            | System.Windows.Forms.Keys.D)));
+            this.SetDesktopPathButton.Size = new System.Drawing.Size(277, 22);
+            this.SetDesktopPathButton.Text = "展開先をデスクトップに設定";
+            this.SetDesktopPathButton.Click += new System.EventHandler(this.SetDesktopPathButton_Click);
+            // 
+            // toolStripMenuItem4
+            // 
+            this.toolStripMenuItem4.Name = "toolStripMenuItem4";
+            this.toolStripMenuItem4.Size = new System.Drawing.Size(274, 6);
+            // 
+            // OpenExtractFolderButton
+            // 
+            this.OpenExtractFolderButton.Name = "OpenExtractFolderButton";
+            this.OpenExtractFolderButton.ShortcutKeys = ((System.Windows.Forms.Keys)(((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.Shift) 
+            | System.Windows.Forms.Keys.F)));
+            this.OpenExtractFolderButton.Size = new System.Drawing.Size(277, 22);
+            this.OpenExtractFolderButton.Text = "展開先のフォルダを開く";
+            this.OpenExtractFolderButton.Click += new System.EventHandler(this.OpenExtractFolderButton_Click);
             // 
             // tabControl1
             // 
@@ -347,6 +406,12 @@
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.ProgressBar progressBar1;
+        private System.Windows.Forms.ToolStripMenuItem 表示VToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem TopMostButton;
+        private System.Windows.Forms.ToolStripMenuItem フォルダFToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem SetDesktopPathButton;
+        private System.Windows.Forms.ToolStripSeparator toolStripMenuItem4;
+        private System.Windows.Forms.ToolStripMenuItem OpenExtractFolderButton;
     }
 }
 
