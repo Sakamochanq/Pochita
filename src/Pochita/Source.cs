@@ -1,12 +1,12 @@
-﻿using System.Windows.Forms;
-using Zipper_Man.utils;
+using System.Windows.Forms;
+using Pochita.utils;
 using System;
 using System.IO;
 using System.Reflection;
 using System.Drawing;
 using System.Diagnostics;
 
-namespace Zipper_Man
+namespace Pochita
 {
     public partial class Source : Form
     {
@@ -26,10 +26,10 @@ namespace Zipper_Man
 
             //Assembly情報からバージョンの取得
             string version = Assembly.GetExecutingAssembly().GetName().Version.ToString();
-            this.Text = $"ZIPPER MAN   |   Sakamochanq   v{version}";
+            this.Text = $"Pochita   |   Sakamochanq   v{version}";
         }
 
-        string title = "Zipper Man";
+        string title = "Pochita";
 
         private void SelectZipButton_Click(object sender, EventArgs e)
         {

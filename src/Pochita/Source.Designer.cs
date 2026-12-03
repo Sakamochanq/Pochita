@@ -1,4 +1,4 @@
-﻿namespace Zipper_Man
+namespace Pochita
 {
     partial class Source
     {
@@ -368,7 +368,7 @@
             this.MaximizeBox = false;
             this.Name = "Source";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "ZIPPER MAN   |   Sakamochanq";
+            this.Text = "Pochita   |   Sakamochanq";
             this.menuStrip1.ResumeLayout(false);
             this.menuStrip1.PerformLayout();
             this.tabControl1.ResumeLayout(false);

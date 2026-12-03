@@ -26,15 +26,15 @@ jobs:
         uses: microsoft/setup-msbuild@v1.1
       
       - name: Restore NuGet packages
-        run: nuget restore src/Zipper-Man.sln
+        run: nuget restore src/Pochita.sln
       
       - name: Build solution
-        run: msbuild src/Zipper-Man.sln /p:Configuration=Release /p:Platform="Any CPU"
+        run: msbuild src/Pochita.sln /p:Configuration=Release /p:Platform="Any CPU"
       
       - name: Get version from AssemblyInfo
         id: version
         run: |
-          $content = Get-Content -Path "src/Zipper-Man/Properties/AssemblyInfo.cs" -Raw
+          $content = Get-Content -Path "src/Pochita/Properties/AssemblyInfo.cs" -Raw
           if ($content -match 'AssemblyVersion\("([^"]+)"\)') {
             $version = $matches[1]
             echo "VERSION=$version" >> $env:GITHUB_OUTPUT
@@ -46,13 +46,13 @@ jobs:
       - name: Prepare release assets
         run: |
           mkdir release
-          copy "src/Zipper-Man/bin/Release/Zipper-Man.exe" "release/"
+          copy "src/Pochita/bin/Release/Pochita.exe" "release/"
       
       - name: Upload artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: Zipper-Man-exe
-          path: release/Zipper-Man.exe
+          name: Pochita-exe
+          path: release/Pochita.exe
       
       - name: Create GitHub Release with Assets
         uses: softprops/action-gh-release@v1
@@ -67,7 +67,7 @@ jobs:
             **Build Details:**
             - Commit: ${{ github.sha }}
             - Run ID: ${{ github.run_id }}
-          files: release/Zipper-Man.exe
+          files: release/Pochita.exe
           draft: true
           prerelease: false
         env:
