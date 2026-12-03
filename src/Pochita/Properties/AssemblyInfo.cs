@@ -1,15 +1,15 @@
-﻿using System.Reflection;
+using System.Reflection;
 using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
 
 // アセンブリに関する一般的な情報は、次の方法で制御されます
 // 制御されます。アセンブリに関連付けられている情報を変更するには、
 // これらの属性値を変更します。
-[assembly: AssemblyTitle("Zipper-Man")]
+[assembly: AssemblyTitle("Pochita")]
 [assembly: AssemblyDescription("助けて チェンソーマン？")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("Sakamochanq")]
-[assembly: AssemblyProduct("Zipper-Man")]
+[assembly: AssemblyProduct("Pochita")]
 [assembly: AssemblyCopyright("Copyright ©  Sakamochanq 2026")]
 [assembly: AssemblyTrademark("Sakamochanq")]
 [assembly: AssemblyCulture("")]

@@ -1,10 +1,10 @@
-﻿using System;
+using System;
 using System.IO;
 using System.IO.Compression;
 using System.Text;
 using System.Windows.Forms;
 
-namespace Zipper_Man.utils
+namespace Pochita.utils
 {
     internal class zip
     {
